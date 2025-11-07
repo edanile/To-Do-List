@@ -1,0 +1,1 @@
+my_list = ["1. Do your ELAR Homework.", "2. Study for Precalculus"]
